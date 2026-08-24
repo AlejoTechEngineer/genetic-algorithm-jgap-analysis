@@ -1,0 +1,12 @@
+# Documentos editables de Word
+*.docx
+*.doc
+~$*.docx
+
+# Carpetas de la actividad (deben permanecer solo en local)
+*[Aa]ctividad*/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.tmp
